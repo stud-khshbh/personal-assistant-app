@@ -1,5 +1,7 @@
 # Personal Assistant Application (PAA)
 
+team ID's( 20220934- 20220750- 20240282)
+
 Console (CLI) application for managing appointments, tasks, goals, events and budgets.
 Python 3.10+, SQLite, standard library only (no `pip install` needed).
 
