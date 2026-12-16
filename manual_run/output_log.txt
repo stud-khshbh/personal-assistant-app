@@ -1,0 +1,1238 @@
+Raw program output per step. Generated 2026-12-16 20:18
+
+===== M2 / setup =====
+Personal Assistant Application
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Account created for sara@test.com. You can log in now.
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Welcome, Sara Ali
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+===== M2 / M2-1 =====
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  ok Saved
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+===== M2 / M2-2 =====
+  x [end_time] End time must be after start time
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+===== M2 / M2-3 =====
+  ! Warning: Overlaps with 'Team Sync' (09:00-10:00)
+  Cancelled, nothing saved.
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+===== M2 / M2-4 =====
+  ! Warning: Overlaps with 'Team Sync' (09:00-10:00)
+  ok Saved
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+===== M2 / M2-5 =====
+  ok Saved
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  ok Saved
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  2027-03-10 08:00-09:00  Brunch
+  2027-03-12 09:00-10:00  Team Sync
+  2027-03-12 09:30-10:30  Review
+  2027-03-12 13:00-14:00  Lunch
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+===== M2 / M2-6 =====
+
+== Edit which appointment? ==
+  1. 2027-03-10 08:00-09:00  Brunch
+  2. 2027-03-12 09:00-10:00  Team Sync
+  3. 2027-03-12 09:30-10:30  Review
+  4. 2027-03-12 13:00-14:00  Lunch
+  0. Cancel
+  ok Saved
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  2027-03-10 08:00-09:00  Brunch
+  2027-03-12 09:00-10:00  Team Sync
+  2027-03-12 09:30-10:30  Review
+  2027-03-12 13:00-14:00  Lunch with Omar
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+===== M2 / M2-7 =====
+
+== Edit which appointment? ==
+  1. 2027-03-10 08:00-09:00  Brunch
+  2. 2027-03-12 09:00-10:00  Team Sync
+  3. 2027-03-12 09:30-10:30  Review
+  4. 2027-03-12 13:00-14:00  Lunch with Omar
+  0. Cancel
+  ! Warning: Overlaps with 'Team Sync' (09:00-10:00), 'Review' (09:30-10:30)
+  Cancelled, nothing saved.
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  2027-03-10 08:00-09:00  Brunch
+  2027-03-12 09:00-10:00  Team Sync
+  2027-03-12 09:30-10:30  Review
+  2027-03-12 13:00-14:00  Lunch with Omar
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+===== M2 / M2-8 =====
+
+== Delete which appointment? ==
+  1. 2027-03-10 08:00-09:00  Brunch
+  2. 2027-03-12 09:00-10:00  Team Sync
+  3. 2027-03-12 09:30-10:30  Review
+  4. 2027-03-12 13:00-14:00  Lunch with Omar
+  0. Cancel
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  2027-03-10 08:00-09:00  Brunch
+  2027-03-12 09:00-10:00  Team Sync
+  2027-03-12 09:30-10:30  Review
+  2027-03-12 13:00-14:00  Lunch with Omar
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+== Delete which appointment? ==
+  1. 2027-03-10 08:00-09:00  Brunch
+  2. 2027-03-12 09:00-10:00  Team Sync
+  3. 2027-03-12 09:30-10:30  Review
+  4. 2027-03-12 13:00-14:00  Lunch with Omar
+  0. Cancel
+  ok Deleted
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  2027-03-10 08:00-09:00  Brunch
+  2027-03-12 09:00-10:00  Team Sync
+  2027-03-12 09:30-10:30  Review
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+===== M3 / setup =====
+Personal Assistant Application
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Account created for sara@test.com. You can log in now.
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Welcome, Sara Ali
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  ok Saved
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+===== M3 / M3-1 =====
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+  ok Saved
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+  [To Do] Write report  due 2027-03-14 10:00 (High)
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+===== M3 / M3-2 =====
+  ! Warning: Due time falls inside 'Team Sync' (09:00-10:00)
+  ok Saved
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+===== M3 / M3-3 =====
+  x [priority] Priority must be Low, Medium or High
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+===== M3 / M3-4 =====
+  x [title] Title is required
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+===== M3 / M3-5 =====
+
+== Which task? ==
+  1. [To Do] Send invoice  due 2027-03-12 09:15 (Medium)
+  2. [To Do] Write report  due 2027-03-14 10:00 (High)
+  0. Cancel
+
+== New status ==
+  1. To Do
+  2. In Progress
+  3. Done
+  0. Back
+  ok Status is now In Progress
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+== Which task? ==
+  1. [To Do] Send invoice  due 2027-03-12 09:15 (Medium)
+  2. [In Progress] Write report  due 2027-03-14 10:00 (High)
+  0. Cancel
+
+== New status ==
+  1. To Do
+  2. In Progress
+  3. Done
+  0. Back
+  ok Status is now Done
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+== Which task? ==
+  1. [To Do] Send invoice  due 2027-03-12 09:15 (Medium)
+  2. [Done] Write report  due 2027-03-14 10:00 (High)
+  0. Cancel
+
+== New status ==
+  1. To Do
+  2. In Progress
+  3. Done
+  0. Back
+  ok Status is now To Do
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+  [To Do] Send invoice  due 2027-03-12 09:15 (Medium)
+  [To Do] Write report  due 2027-03-14 10:00 (High)
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+===== M3 / M3-6 =====
+  ok Saved
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+== Which task? ==
+  1. [To Do] Send invoice  due 2027-03-12 09:15 (Medium)
+  2. [To Do] Write report  due 2027-03-14 10:00 (High)
+  3. [To Do] Buy  due 2027-03-20  (Low)
+  0. Cancel
+
+== New status ==
+  1. To Do
+  2. In Progress
+  3. Done
+  0. Back
+  ok Status is now Done
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+== Which task? ==
+  1. [Done] Send invoice  due 2027-03-12 09:15 (Medium)
+  2. [To Do] Write report  due 2027-03-14 10:00 (High)
+  3. [To Do] Buy  due 2027-03-20  (Low)
+  0. Cancel
+
+== New status ==
+  1. To Do
+  2. In Progress
+  3. Done
+  0. Back
+  ok Status is now In Progress
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+  [Done] Send invoice  due 2027-03-12 09:15 (Medium)
+  [In Progress] Write report  due 2027-03-14 10:00 (High)
+  [To Do] Buy  due 2027-03-20  (Low)
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+===== M3 / M3-7 =====
+
+== Edit which task? ==
+  1. [Done] Send invoice  due 2027-03-12 09:15 (Medium)
+  2. [In Progress] Write report  due 2027-03-14 10:00 (High)
+  3. [To Do] Buy  due 2027-03-20  (Low)
+  0. Cancel
+  ! Warning: Due time falls inside 'Team Sync' (09:00-10:00)
+  Cancelled, nothing saved.
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+===== M3 / M3-8 =====
+
+== Delete which task? ==
+  1. [Done] Send invoice  due 2027-03-12 09:15 (Medium)
+  2. [In Progress] Write report  due 2027-03-14 10:00 (High)
+  3. [To Do] Buy  due 2027-03-20  (Low)
+  0. Cancel
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+  [Done] Send invoice  due 2027-03-12 09:15 (Medium)
+  [In Progress] Write report  due 2027-03-14 10:00 (High)
+  [To Do] Buy  due 2027-03-20  (Low)
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+== Delete which task? ==
+  1. [Done] Send invoice  due 2027-03-12 09:15 (Medium)
+  2. [In Progress] Write report  due 2027-03-14 10:00 (High)
+  3. [To Do] Buy  due 2027-03-20  (Low)
+  0. Cancel
+  ok Deleted
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+  [Done] Send invoice  due 2027-03-12 09:15 (Medium)
+  [In Progress] Write report  due 2027-03-14 10:00 (High)
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+===== M4 / setup =====
+Personal Assistant Application
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Account created for sara@test.com. You can log in now.
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Welcome, Sara Ali
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+===== M4 / M4-1 =====
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  ok Goal created (Active, 0%)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+===== M4 / M4-2 =====
+  ok Goal created (Active, 0%)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  Learn Spanish: 0% (Active)  target 2027-12-31
+  Run 10 km: 0% (Active)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+===== M4 / M4-3 =====
+
+== Edit which goal? ==
+  1. Learn Spanish: 0% (Active)
+  2. Run 10 km: 0% (Active)
+  0. Cancel
+  ok Saved. Status: Active
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  Learn Spanish: 65% (Active)  target 2027-12-31
+  Run 10 km: 0% (Active)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+===== M4 / M4-4 =====
+
+== Edit which goal? ==
+  1. Learn Spanish: 65% (Active)
+  2. Run 10 km: 0% (Active)
+  0. Cancel
+  ok Saved. Status: Completed
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  Learn Spanish: 100% (Completed)  target 2027-12-31
+  Run 10 km: 0% (Active)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+===== M4 / M4-5 =====
+
+== Edit which goal? ==
+  1. Learn Spanish: 100% (Completed)
+  2. Run 10 km: 0% (Active)
+  0. Cancel
+  x [progress] Progress must be between 0 and 100
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+== Edit which goal? ==
+  1. Learn Spanish: 100% (Completed)
+  2. Run 10 km: 0% (Active)
+  0. Cancel
+  x [progress] Progress must be between 0 and 100
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  Learn Spanish: 100% (Completed)  target 2027-12-31
+  Run 10 km: 0% (Active)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+===== M4 / M4-6 =====
+
+== Edit which goal? ==
+  1. Learn Spanish: 100% (Completed)
+  2. Run 10 km: 0% (Active)
+  0. Cancel
+  ok Saved. Status: Active
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  Learn Spanish: 90% (Active)  target 2027-12-31
+  Run 10 km: 0% (Active)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+===== M4 / M4-7 =====
+
+== Delete which goal? ==
+  1. Learn Spanish: 90% (Active)
+  2. Run 10 km: 0% (Active)
+  0. Cancel
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  Learn Spanish: 90% (Active)  target 2027-12-31
+  Run 10 km: 0% (Active)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+== Delete which goal? ==
+  1. Learn Spanish: 90% (Active)
+  2. Run 10 km: 0% (Active)
+  0. Cancel
+  ok Deleted
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  Learn Spanish: 90% (Active)  target 2027-12-31
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+===== M7 / setup =====
+Personal Assistant Application
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Account created for sara@test.com. You can log in now.
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Welcome, Sara Ali
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+===== M7 / M7-1 =====
+
+######## DASHBOARD (2026-12-16) ########
+
+-- Next 7 days --
+  Nothing planned. Add an appointment or an event.
+
+-- Pending tasks --
+  No pending tasks.
+
+-- Active goals (0 active, 0 completed) --
+  No active goals.
+
+-- Budget status --
+  No active budget.
+
+-- Expense summary (2026-12-01 to 2026-12-31, All) --
+  Total: 0.00
+
+== Filters ==
+  1. Expense summary: period + category
+  2. Goal summary: period
+  3. Reset filters
+  0. Back to main menu
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+===== M7 / setup2 =====
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+  ok Saved
+
+== Appointments ==
+  1. List
+  2. Add
+  3. Edit
+  4. Delete
+  0. Back
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+== Events ==
+  1. List
+  2. Add event (with reminders)
+  3. Edit event
+  4. Add reminder to an event
+  5. Delete event
+  0. Back
+
+== Type ==
+  1. Birthday
+  2. Meeting
+  3. Celebration
+  4. Other
+  0. Other (default)
+Reminders (A6): 1=10 minutes before, 2=1 hour before, 3=1 day before, 4=1 week before
+  ok Event saved with 0 reminder(s)
+
+== Events ==
+  1. List
+  2. Add event (with reminders)
+  3. Edit event
+  4. Add reminder to an event
+  5. Delete event
+  0. Back
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+  ok Saved
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+  ok Saved
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+== Which task? ==
+  1. [To Do] T2  due 2026-12-17  (Low)
+  2. [To Do] T1  due 2026-12-18  (High)
+  0. Cancel
+
+== New status ==
+  1. To Do
+  2. In Progress
+  3. Done
+  0. Back
+  ok Status is now Done
+
+== Tasks ==
+  1. List
+  2. Create
+  3. Edit
+  4. Change status
+  5. Delete
+  0. Back
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  ok Goal created (Active, 0%)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+  ok Goal created (Active, 0%)
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+== Edit which goal? ==
+  1. G1: 0% (Active)
+  2. G2: 0% (Active)
+  0. Cancel
+  ok Saved. Status: Active
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+== Edit which goal? ==
+  1. G1: 40% (Active)
+  2. G2: 0% (Active)
+  0. Cancel
+  ok Saved. Status: Completed
+
+== Goals ==
+  1. List
+  2. Create
+  3. Edit / update progress
+  4. Delete
+  0. Back
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+== Budgets and expenses ==
+  1. List budgets (spent / remaining)
+  2. Create budget
+  3. Edit budget
+  4. Delete budget
+  5. Record expense
+  6. List expenses
+  7. Edit expense
+  8. Delete expense
+  9. Total for a period / category
+  0. Back
+  ok Budget saved
+
+== Budgets and expenses ==
+  1. List budgets (spent / remaining)
+  2. Create budget
+  3. Edit budget
+  4. Delete budget
+  5. Record expense
+  6. List expenses
+  7. Edit expense
+  8. Delete expense
+  9. Total for a period / category
+  0. Back
+  ok Saved
+  Food budget: spent 300.00 | remaining 200.00
+
+== Budgets and expenses ==
+  1. List budgets (spent / remaining)
+  2. Create budget
+  3. Edit budget
+  4. Delete budget
+  5. Record expense
+  6. List expenses
+  7. Edit expense
+  8. Delete expense
+  9. Total for a period / category
+  0. Back
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+===== M7 / M7-2 =====
+
+######## DASHBOARD (2026-12-16) ########
+
+-- Next 7 days --
+  [Appointment] 2026-12-19 10:00  Dentist
+
+-- Pending tasks --
+  [To Do] T1  due 2026-12-18  (High)
+
+-- Active goals (1 active, 1 completed) --
+  G1: 40%
+
+-- Budget status --
+  Food: spent 300.00 of 500.00, remaining 200.00
+  TOTAL spent 300.00 | remaining 200.00
+
+-- Expense summary (2026-12-01 to 2026-12-31, All) --
+  Total: 300.00
+
+== Filters ==
+  1. Expense summary: period + category
+  2. Goal summary: period
+  3. Reset filters
+  0. Back to main menu
+
+===== M7 / M7-3 =====
+
+== Period ==
+  1. This week
+  2. This month
+  3. Custom range
+  0. Back
+
+######## DASHBOARD (2026-12-16) ########
+
+-- Next 7 days --
+  [Appointment] 2026-12-19 10:00  Dentist
+
+-- Pending tasks --
+  [To Do] T1  due 2026-12-18  (High)
+
+-- Active goals (1 active, 1 completed) --
+  G1: 40%
+
+-- Budget status --
+  Food: spent 300.00 of 500.00, remaining 200.00
+  TOTAL spent 300.00 | remaining 200.00
+
+-- Expense summary (2026-12-01 to 2026-12-31, Food) --
+  Total: 300.00
+
+== Filters ==
+  1. Expense summary: period + category
+  2. Goal summary: period
+  3. Reset filters
+  0. Back to main menu
+
+===== M7 / M7-4 =====
+
+== Period ==
+  1. This week
+  2. This month
+  3. Custom range
+  0. Back
+  x [date_range] Start date must not be after end date
+
+######## DASHBOARD (2026-12-16) ########
+
+-- Next 7 days --
+  [Appointment] 2026-12-19 10:00  Dentist
+
+-- Pending tasks --
+  [To Do] T1  due 2026-12-18  (High)
+
+-- Active goals (1 active, 1 completed) --
+  G1: 40%
+
+-- Budget status --
+  Food: spent 300.00 of 500.00, remaining 200.00
+  TOTAL spent 300.00 | remaining 200.00
+
+-- Expense summary (2026-12-01 to 2026-12-31, Food) --
+  Total: 300.00
+
+== Filters ==
+  1. Expense summary: period + category
+  2. Goal summary: period
+  3. Reset filters
+  0. Back to main menu
+
+===== M7 / M7-5 =====
+
+== Period ==
+  1. This week
+  2. This month
+  3. Custom range
+  0. Back
+
+######## DASHBOARD (2026-12-16) ########
+
+-- Next 7 days --
+  [Appointment] 2026-12-19 10:00  Dentist
+
+-- Pending tasks --
+  [To Do] T1  due 2026-12-18  (High)
+
+-- Active goals (0 active, 0 completed) --
+  No active goals.
+
+-- Budget status --
+  Food: spent 300.00 of 500.00, remaining 200.00
+  TOTAL spent 300.00 | remaining 200.00
+
+-- Expense summary (2026-12-01 to 2026-12-31, Food) --
+  Total: 300.00
+
+== Filters ==
+  1. Expense summary: period + category
+  2. Goal summary: period
+  3. Reset filters
+  0. Back to main menu
+
+===== M7 / M7-6 =====
+
+######## DASHBOARD (2026-12-16) ########
+
+-- Next 7 days --
+  [Appointment] 2026-12-19 10:00  Dentist
+
+-- Pending tasks --
+  [To Do] T1  due 2026-12-18  (High)
+
+-- Active goals (1 active, 1 completed) --
+  G1: 40%
+
+-- Budget status --
+  Food: spent 300.00 of 500.00, remaining 200.00
+  TOTAL spent 300.00 | remaining 200.00
+
+-- Expense summary (2026-12-01 to 2026-12-31, All) --
+  Total: 300.00
+
+== Filters ==
+  1. Expense summary: period + category
+  2. Goal summary: period
+  3. Reset filters
+  0. Back to main menu
+
+===== M7 / M7-7 =====
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+Logged out.
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Account created for omar@test.com. You can log in now.
+
+== Welcome ==
+  1. Sign up
+  2. Log in
+  0. Exit
+  ok Welcome, Omar Said
+
+== Main menu ==
+  1. Dashboard
+  2. Profile
+  3. Appointments
+  4. Tasks
+  5. Goals
+  6. Events
+  7. Budgets and expenses
+  0. Log out
+
+######## DASHBOARD (2026-12-16) ########
+
+-- Next 7 days --
+  Nothing planned. Add an appointment or an event.
+
+-- Pending tasks --
+  No pending tasks.
+
+-- Active goals (0 active, 0 completed) --
+  No active goals.
+
+-- Budget status --
+  No active budget.
+
+-- Expense summary (2026-12-01 to 2026-12-31, All) --
+  Total: 0.00
+
+== Filters ==
+  1. Expense summary: period + category
+  2. Goal summary: period
+  3. Reset filters
+  0. Back to main menu

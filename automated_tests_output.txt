@@ -1,0 +1,59 @@
+test_at01_register_valid (test_account.AccountTests.test_at01_register_valid) ... ok
+test_at02_duplicate_email (test_account.AccountTests.test_at02_duplicate_email) ... ok
+test_at02_short_password (test_account.AccountTests.test_at02_short_password) ... ok
+test_at03_login_wrong_password (test_account.AccountTests.test_at03_login_wrong_password) ... ok
+test_at04_profile_and_password (test_account.AccountTests.test_at04_profile_and_password) ... ok
+test_at24_full_scenario (test_budget.AlertTests.test_at24_full_scenario) ... ok
+test_exactly_at_threshold_alerts (test_budget.AlertTests.test_exactly_at_threshold_alerts) ... ok
+test_gateway_down_alert_stays_pending_then_is_sent (test_budget.AlertTests.test_gateway_down_alert_stays_pending_then_is_sent) ... Notification could not be delivered; it stays Pending
+ok
+test_no_repeat_after_going_over_again (test_budget.AlertTests.test_no_repeat_after_going_over_again) ... ok
+test_period_total_is_exact_to_2_decimals (test_budget.AlertTests.test_period_total_is_exact_to_2_decimals) ... ok
+test_raising_budget_allows_new_alert (test_budget.AlertTests.test_raising_budget_allows_new_alert) ... ok
+test_at22_default_threshold_and_other_category (test_budget.BudgetTests.test_at22_default_threshold_and_other_category) ... ok
+test_at22_edit_and_delete_keeps_expenses (test_budget.BudgetTests.test_at22_edit_and_delete_keeps_expenses) ... ok
+test_at22_validation_cases (test_budget.BudgetTests.test_at22_validation_cases) ... ok
+test_users_cannot_touch_each_others_budgets (test_budget.BudgetTests.test_users_cannot_touch_each_others_budgets) ... ok
+test_at23_record_edit_delete (test_budget.ExpenseTests.test_at23_record_edit_delete) ... ok
+test_at23_validation (test_budget.ExpenseTests.test_at23_validation) ... ok
+test_case_a_content (test_dashboard.DashboardTests.test_case_a_content) ... ok
+test_case_b_expense_filter (test_dashboard.DashboardTests.test_case_b_expense_filter) ... ok
+test_case_c_invalid_range (test_dashboard.DashboardTests.test_case_c_invalid_range) ... ok
+test_case_d_goal_filter_week (test_dashboard.DashboardTests.test_case_d_goal_filter_week) ... ok
+test_empty_sections_for_new_user (test_dashboard.DashboardTests.test_empty_sections_for_new_user) ... ok
+test_load_time_under_2_seconds (test_dashboard.DashboardTests.test_load_time_under_2_seconds) ... ok
+test_abstract_cannot_be_instantiated (test_dashboard.PlannerItemTests.test_abstract_cannot_be_instantiated) ... ok
+test_template_validate (test_dashboard.PlannerItemTests.test_template_validate) ... ok
+test_at18_case_a_saved_with_reminders_delivered_on_time (test_events.EventTests.test_at18_case_a_saved_with_reminders_delivered_on_time) ... ok
+test_at18_invalid_cases (test_events.EventTests.test_at18_invalid_cases) ... ok
+test_at19_order_earliest_first (test_events.EventTests.test_at19_order_earliest_first) ... ok
+test_at20_edit_moves_reminders (test_events.EventTests.test_at20_edit_moves_reminders) ... ok
+test_at21_delete_cancels_reminders (test_events.EventTests.test_at21_delete_cancels_reminders) ... ok
+test_gateway_down_reminder_stays_pending_and_is_sent_later (test_events.EventTests.test_gateway_down_reminder_stays_pending_and_is_sent_later) ... Notification could not be delivered; it stays Pending
+Reminder 1 not delivered, still Pending
+ok
+test_other_user_cannot_access_event (test_events.EventTests.test_other_user_cannot_access_event) ... ok
+test_reminder_in_the_past_is_rejected_and_nothing_saved (test_events.EventTests.test_reminder_in_the_past_is_rejected_and_nothing_saved) ... ok
+test_at05_case_a_valid_saved (test_schedule.AppointmentTests.test_at05_case_a_valid_saved) ... ok
+test_at05_case_b_end_before_start (test_schedule.AppointmentTests.test_at05_case_b_end_before_start) ... ok
+test_at05_case_c_overlap_warning_names_existing (test_schedule.AppointmentTests.test_at05_case_c_overlap_warning_names_existing) ... ok
+test_at06_ordering (test_schedule.AppointmentTests.test_at06_ordering) ... ok
+test_at07_edit_with_overlap_and_ownership (test_schedule.AppointmentTests.test_at07_edit_with_overlap_and_ownership) ... ok
+test_at08_delete (test_schedule.AppointmentTests.test_at08_delete) ... ok
+test_back_to_back_is_not_overlap (test_schedule.AppointmentTests.test_back_to_back_is_not_overlap) ... ok
+test_other_users_appointments_do_not_conflict (test_schedule.AppointmentTests.test_other_users_appointments_do_not_conflict) ... ok
+test_at14_create_active_zero (test_schedule.GoalTests.test_at14_create_active_zero) ... ok
+test_at16_progress_rules (test_schedule.GoalTests.test_at16_progress_rules) ... ok
+test_at17_delete (test_schedule.GoalTests.test_at17_delete) ... ok
+test_goal_requires_title_and_valid_date (test_schedule.GoalTests.test_goal_requires_title_and_valid_date) ... ok
+test_at09_create_and_conflict (test_schedule.TaskTests.test_at09_create_and_conflict) ... ok
+test_at11_edit_with_conflict (test_schedule.TaskTests.test_at11_edit_with_conflict) ... ok
+test_at12_delete_and_ownership (test_schedule.TaskTests.test_at12_delete_and_ownership) ... ok
+test_at13_status_changes_touch_only_status (test_schedule.TaskTests.test_at13_status_changes_touch_only_status) ... ok
+test_invalid_priority_and_missing_fields (test_schedule.TaskTests.test_invalid_priority_and_missing_fields) ... ok
+test_new_task_is_always_todo (test_schedule.TaskTests.test_new_task_is_always_todo) ... ok
+
+----------------------------------------------------------------------
+Ran 51 tests in 0.040s
+
+OK
